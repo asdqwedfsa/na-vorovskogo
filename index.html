@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>На Воровского — автосервис, шиномонтаж и автомойка 24/7 в Казани</title>
+<meta name="description" content="Автосервис на Воровского, 15Б в Казани. Шиномонтаж, балансировка, ремонт проколов, замена масла, автомойка и химчистка. Работаем круглосуточно.">
+<meta name="theme-color" content="#0b0c0e">
+<link rel="icon" href="assets/mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body id="top">
+<svg class="defs" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<symbol id="pin" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.7"/></symbol>
+<symbol id="phone" viewBox="0 0 24 24"><path d="M5 3h3l2 5-2.5 2a14 14 0 0 0 6.5 6.5l2-2.5 5 2v3c0 1.3-1 2.3-2.5 2C10 20 4 14 3 5.5 2.8 4 3.7 3 5 3Z"/></symbol>
+<symbol id="calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7.5 3v4m9-4v4M3 10h18m-13 5 3 3 5-5"/></symbol>
+<symbol id="wa" viewBox="0 0 24 24"><path d="M4.1 16.8 3 21l4.4-1.1A9.4 9.4 0 1 0 4.1 16.8Z"/><path fill="currentColor" stroke="none" d="M8.8 6.8c.5 0 .6.2.8.6l.9 2c.2.5-.5 1-1 1.6.7 1.5 2 2.7 3.6 3.3l1-1.2c.3-.3.5-.3.9-.1l1.9.9c.5.2.6.4.4 1.2-.3 1.1-1.2 1.8-2.8 1.7-3.1-.3-7.5-4-7.7-7.5 0-1.3.8-2.6 2-2.5Z"/></symbol>
+<symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+</svg>
+<header><div class="wrap bar">
+<a class="brand" href="#top" aria-label="На Воровского, на главную"><img class="mark" src="assets/mark.svg" alt=""><img src="assets/brand.svg" alt="На Воровского"></a>
+<nav id="menu"><a href="#services">Услуги и цены</a><a href="#about">О сервисе</a><a href="#contacts">Контакты</a></nav>
+<div class="quick"><a class="phone" href="tel:+79867246955" aria-label="Позвонить +7 986 724-69-55"><svg><use href="#phone"/></svg><span>+7 986 724-69-55</span></a>
+<a class="whatsapp" href="https://wa.me/79867246955" target="_blank" rel="noopener noreferrer" aria-label="Написать в WhatsApp"><svg><use href="#wa"/></svg></a>
+<button class="menuBtn" aria-controls="menu" aria-label="Меню" aria-expanded="false"><span></span><span></span></button></div>
+</div></header>
+<main>
+<section class="hero">
+<img class="heroimg" src="assets/garage.png" alt="" fetchpriority="high">
+<div class="wrap lead">
+<div class="meta"><span><i></i>Открыто 24/7</span><button data-map><svg><use href="#pin"/></svg>Казань, ул. Воровского, 15Б</button></div>
+<h1><img src="assets/title1.svg" alt="Автосервис"><img src="assets/title2.svg" alt="на Воровского"></h1>
+<p>Шиномонтаж, замена масла и автомойка.<br>Работаем круглосуточно, без выходных.</p>
+<div class="actions"><button class="btn primary" data-book><svg><use href="#calendar"/></svg>Записаться</button><button class="btn" data-map><svg><use href="#pin"/></svg>Как добраться</button></div>
+</div></section>
+<section class="wrap block" id="services">
+<div class="sectionTop">
+<h2>Наши услуги</h2>
+<div class="filters" role="group" aria-label="Категории услуг"><button aria-pressed="true" data-filter="all">Все</button><button aria-pressed="false" data-filter="tyres">Шиномонтаж</button><button aria-pressed="false" data-filter="maintenance">ТО</button><button aria-pressed="false" data-filter="care">Мойка и уход</button></div>
+</div>
+<div class="grid" id="catalog"></div>
+</section>
+<section id="about"><div class="wrap block split">
+<div><h2>О сервисе</h2><p>Мы находимся в ГСК «Воровский», рядом с метро «Северный вокзал» в Казани. За один визит можно переобуть машину, заменить масло и помыть кузов.</p>
+<div class="links"><a href="https://2gis.ru/kazan/firm/70000001082890335/tab/reviews" target="_blank" rel="noreferrer">Отзывы в 2ГИС</a><a href="https://yandex.ru/maps/org/na_vorovskogo/146674987259/reviews/" target="_blank" rel="noreferrer">Отзывы на Яндексе</a></div></div>
+<div class="faq">
+<details open><summary>Как записаться на удобное время?</summary><p>Выберите услугу, дату и время. В WhatsApp откроется готовый текст. Отправьте его и дождитесь подтверждения мастера. Можно также записаться по телефону.</p></details>
+<details><summary>Как узнать стоимость работ?</summary><p>Замена масла стоит 1 000 ₽. Чтобы уточнить стоимость расходников или других работ, укажите марку и модель авто. Для шиномонтажа пригодится размер колёс.</p></details>
+<details><summary>Можно приехать ночью?</summary><p>Да, комплекс работает круглосуточно. Перед выездом позвоните по номеру <a href="tel:+79867246955">+7 986 724-69-55</a>, чтобы уточнить, когда освободится мастер.</p></details>
+</div>
+</div></section>
+<section id="contacts" class="wrap block">
+<h2>Контакты</h2>
+<div class="contacts">
+<div><svg><use href="#pin"/></svg><strong>Казань, ул. Воровского, 15Б</strong><p>ГСК «Воровский»</p><button class="inline" data-map>Как добраться</button></div>
+<div><svg><use href="#clock"/></svg><strong>Круглосуточно</strong><p>Каждый день, без выходных</p><button class="inline" data-book>Записаться</button></div>
+<div><svg><use href="#phone"/></svg><strong><a href="tel:+79867246955">+7 986 724-69-55</a></strong><p>Звонки и сообщения</p><a class="inline" href="https://wa.me/79867246955" target="_blank" rel="noreferrer">Написать в WhatsApp</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><span>© На Воровского, Казань</span><a href="#top">Наверх</a></div></footer>
+<dialog id="route" aria-labelledby="routeTitle"><button class="close" aria-label="Закрыть"></button><h3 id="routeTitle">Как добраться</h3><p>Казань, ул. Воровского, 15Б<br>ГСК «Воровский», м. Северный вокзал</p>
+<a class="btn primary" href="https://yandex.ru/maps/?rtext=~Казань%2C%20улица%20Воровского%2C%2015Б&amp;rtt=auto" target="_blank" rel="noreferrer">Маршрут в Яндекс Картах</a>
+<a class="btn" href="https://2gis.ru/kazan/firm/70000001082890335" target="_blank" rel="noreferrer">Открыть в 2ГИС</a><button class="inline copy" type="button" aria-live="polite">Скопировать адрес</button></dialog>
+<dialog id="detail" aria-labelledby="detailTitle"><button class="close" aria-label="Закрыть"></button><div class="photo"></div><h3 id="detailTitle"></h3><p id="description"></p><strong id="price"></strong><button class="btn primary" id="serviceBook">Записаться</button><a id="ask" class="btn" target="_blank" rel="noreferrer">Уточнить стоимость в WhatsApp</a></dialog>
+<dialog id="book" aria-labelledby="bookTitle"><button class="close" aria-label="Закрыть"></button><h3 id="bookTitle">Запись в сервис</h3>
+<p>Выберите удобное время по Казани. Запись подтвердит мастер в WhatsApp.</p>
+<form id="request">
+<label>Услуга<select name="service" required><option value="" disabled selected>Выберите услугу</option></select></label>
+<div class="pair"><label>Дата<input name="day" type="date" required></label><label>Время<input name="hour" type="time" required></label></div>
+<label>Автомобиль <span>необязательно</span><input name="car" maxlength="80" placeholder="Марка и модель"></label>
+<label>Комментарий <span>необязательно</span><textarea name="note" rows="2" maxlength="350" placeholder="Например, размер колёс"></textarea></label>
+<button type="submit" class="btn primary"><svg><use href="#wa"/></svg>Продолжить в WhatsApp</button>
+<small>Откроется чат с готовым сообщением. Отправьте его мастеру или позвоните <a href="tel:+79867246955">+7 986 724-69-55</a>.</small>
+</form>
+</dialog>
+</body></html>
